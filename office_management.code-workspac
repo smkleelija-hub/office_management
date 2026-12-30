@@ -1,0 +1,30 @@
+{
+  "folders": [
+    {
+      "name": "Backend (FastAPI)",
+      "path": "backend"
+    },
+    {
+      "name": "Mobile (Flutter)",
+      "path": "mobile"
+    },
+    {
+      "name": "Admin Dashboard (Next.js)",
+      "path": "admin"
+    }
+  ],
+  "settings": {
+    // Force specific tool behaviors across the folders safely
+    "eslint.workingDirectories": [{ "pattern": "./admin" }]
+  },
+  "extensions": {
+    // Automatically prompt them to install required tools
+    "recommendations": [
+      "ms-python.python",
+      "ms-python.vscode-pylance",
+      "dart-code.flutter",
+      "dbaeumer.vscode-eslint",
+      "esbenp.prettier-vscode"
+    ]
+  }
+}

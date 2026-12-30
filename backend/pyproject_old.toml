@@ -1,0 +1,26 @@
+[project]
+name = "app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "smkleelija-hub", email = "smk.leelija@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.141.1",
+    "sqlalchemy>=2.0.54",
+]
+
+# [project.scripts]
+# backend = "app:main"
+
+[tool.fastapi]
+entrypoint = "app.main:app"
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"
